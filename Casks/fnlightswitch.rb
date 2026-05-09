@@ -1,6 +1,6 @@
 cask "fnlightswitch" do
-  version "0.4.0"
-  sha256 "REPLACE_AFTER_FIRST_RELEASE_BUILDS"
+  version "0.5.0"
+  sha256 "de4130edfcc88f3835beb0bd202bce35af65c828cf692663a0b73d87c69f9c66"
 
   url "https://github.com/kuroru2/better-layout-switcher/releases/download/v#{version}/FnLightSwitch-macOS.dmg"
   name "FnLightSwitch"
